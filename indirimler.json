@@ -1,6 +1,6 @@
 {
- "guncellenme": "2026-12-27T17:11:13+00:00",
- "toplam": 679,
+ "guncellenme": "2026-12-27T23:10:33+00:00",
+ "toplam": 678,
  "kaynaklar": {
   "Steam": {
    "durum": "hata",
@@ -8,7 +8,7 @@
   },
   "Wraith Esports": {
    "durum": "basarili",
-   "urun_sayisi": 679
+   "urun_sayisi": 678
   }
  },
  "urunler": [
@@ -1619,18 +1619,6 @@
    "para_birimi": "TRY",
    "link": "https://wraithesports.com/products/x-raypad-obsidian-mouse-skates",
    "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/obsi.png?v=1785233258"
-  },
-  {
-   "id": "wraith-11041259782337",
-   "kaynak": "Wraith Esports",
-   "baslik": "XVX 4-Key Keycap Puller",
-   "kategori": "Klavye Aksesuarı",
-   "eski_fiyat": 499.0,
-   "yeni_fiyat": 399.0,
-   "indirim_orani": 20,
-   "para_birimi": "TRY",
-   "link": "https://wraithesports.com/products/xvx-4-key-keycap-puller",
-   "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/x_c6e54f09-752d-4337-9418-7aa994f4b4a7.png?v=1786436159"
   },
   {
    "id": "wraith-11020593692865",
