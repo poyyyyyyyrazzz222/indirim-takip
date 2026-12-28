@@ -1,6 +1,6 @@
 {
- "guncellenme": "2026-12-27T23:10:33+00:00",
- "toplam": 678,
+ "guncellenme": "2026-12-28T11:26:22+00:00",
+ "toplam": 677,
  "kaynaklar": {
   "Steam": {
    "durum": "hata",
@@ -8,7 +8,7 @@
   },
   "Wraith Esports": {
    "durum": "basarili",
-   "urun_sayisi": 678
+   "urun_sayisi": 677
   }
  },
  "urunler": [
@@ -7115,18 +7115,6 @@
    "para_birimi": "TRY",
    "link": "https://wraithesports.com/products/pulsar-pro-series-jinggg-x-wireless-mouse",
    "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/front_f5b731af-c15e-48cb-95f3-9b2ea89762ac.png?v=1783942611"
-  },
-  {
-   "id": "wraith-10936836751553",
-   "kaynak": "Wraith Esports",
-   "baslik": "Pulsar Xlite CrazyLight Wireless Mouse",
-   "kategori": "Mouse",
-   "eski_fiyat": 8499.0,
-   "yeni_fiyat": 8099.0,
-   "indirim_orani": 5,
-   "para_birimi": "TRY",
-   "link": "https://wraithesports.com/products/pulsar-xlite-crazylight-wireless-mouse",
-   "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/Medium1.png?v=1773831380"
   },
   {
    "id": "wraith-10651752431809",
