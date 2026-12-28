@@ -1,5 +1,5 @@
 {
- "guncellenme": "2026-12-28T11:26:22+00:00",
+ "guncellenme": "2026-12-28T13:45:56+00:00",
  "toplam": 677,
  "kaynaklar": {
   "Steam": {
@@ -2329,6 +2329,18 @@
    "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/Umbra.png?v=1775478350"
   },
   {
+   "id": "wraith-10864837296321",
+   "kaynak": "Wraith Esports",
+   "baslik": "ATK RS6 Air Klavye (Manyetik Switch / HE)",
+   "kategori": "Klavye",
+   "eski_fiyat": 4999.0,
+   "yeni_fiyat": 4399.0,
+   "indirim_orani": 12,
+   "para_birimi": "TRY",
+   "link": "https://wraithesports.com/products/atk-rs6-air-klavye-manyetik-switch-he",
+   "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/rs6_aspas.png?v=1795762248"
+  },
+  {
    "id": "wraith-10799012806849",
    "kaynak": "Wraith Esports",
    "baslik": "Celest Wyvern Black Remaster IEM Kulaklık",
@@ -2495,18 +2507,6 @@
    "para_birimi": "TRY",
    "link": "https://wraithesports.com/products/atk-a98-mekanik-klavye",
    "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/Arctic.png?v=1763023016"
-  },
-  {
-   "id": "wraith-10864837296321",
-   "kaynak": "Wraith Esports",
-   "baslik": "ATK RS6 Air Klavye (Manyetik Switch / HE)",
-   "kategori": "Klavye",
-   "eski_fiyat": 4699.0,
-   "yeni_fiyat": 4199.0,
-   "indirim_orani": 11,
-   "para_birimi": "TRY",
-   "link": "https://wraithesports.com/products/atk-rs6-air-klavye-manyetik-switch-he",
-   "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/rs6_aspas.png?v=1795762248"
   },
   {
    "id": "wraith-10927692021953",
