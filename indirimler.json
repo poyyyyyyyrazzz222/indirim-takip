@@ -1,6 +1,6 @@
 {
- "guncellenme": "2026-12-29T11:12:39+00:00",
- "toplam": 676,
+ "guncellenme": "2026-12-29T13:39:01+00:00",
+ "toplam": 675,
  "kaynaklar": {
   "Steam": {
    "durum": "hata",
@@ -8,7 +8,7 @@
   },
   "Wraith Esports": {
    "durum": "basarili",
-   "urun_sayisi": 676
+   "urun_sayisi": 675
   }
  },
  "urunler": [
@@ -4247,18 +4247,6 @@
    "para_birimi": "TRY",
    "link": "https://wraithesports.com/products/fantech-yari-series-wireless-mouse",
    "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/yarieblck.png?v=1778654278"
-  },
-  {
-   "id": "wraith-10975996084417",
-   "kaynak": "Wraith Esports",
-   "baslik": "Fantech Zenith Pro Oyun Kolu",
-   "kategori": "Oyun Kolu",
-   "eski_fiyat": 3199.0,
-   "yeni_fiyat": 2899.0,
-   "indirim_orani": 9,
-   "para_birimi": "TRY",
-   "link": "https://wraithesports.com/products/fantech-zenith-pro-oyun-kolu",
-   "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/zenithproblack.png?v=1778658034"
   },
   {
    "id": "wraith-10907452604609",
