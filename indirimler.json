@@ -1,6 +1,6 @@
 {
- "guncellenme": "2026-12-29T07:58:48+00:00",
- "toplam": 677,
+ "guncellenme": "2026-12-29T11:12:39+00:00",
+ "toplam": 676,
  "kaynaklar": {
   "Steam": {
    "durum": "hata",
@@ -8,7 +8,7 @@
   },
   "Wraith Esports": {
    "durum": "basarili",
-   "urun_sayisi": 677
+   "urun_sayisi": 676
   }
  },
  "urunler": [
@@ -3431,18 +3431,6 @@
    "para_birimi": "TRY",
    "link": "https://wraithesports.com/products/kiwi-ears-halcyon-iem-kulaklik",
    "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/ust1_53da2224-bbbe-444e-bb5b-5a35d24bc6cc.png?v=1781179003"
-  },
-  {
-   "id": "wraith-10445981876417",
-   "kaynak": "Wraith Esports",
-   "baslik": "Kiwi Ears Quartet IEM Kulaklık",
-   "kategori": "Kulaklık ve Ses",
-   "eski_fiyat": 6299.0,
-   "yeni_fiyat": 5699.0,
-   "indirim_orani": 10,
-   "para_birimi": "TRY",
-   "link": "https://wraithesports.com/products/kiwi-ears-quartet",
-   "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/IMG_9224.webp?v=1756290587"
   },
   {
    "id": "wraith-11109372756161",
