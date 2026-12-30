@@ -1,6 +1,6 @@
 {
- "guncellenme": "2026-12-30T15:23:49+00:00",
- "toplam": 675,
+ "guncellenme": "2026-12-30T17:19:24+00:00",
+ "toplam": 674,
  "kaynaklar": {
   "Steam": {
    "durum": "hata",
@@ -8,7 +8,7 @@
   },
   "Wraith Esports": {
    "durum": "basarili",
-   "urun_sayisi": 675
+   "urun_sayisi": 674
   }
  },
  "urunler": [
@@ -1379,18 +1379,6 @@
    "para_birimi": "TRY",
    "link": "https://wraithesports.com/products/esptiger-c6-carbon-mouse-skates",
    "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/x_d8339efa-7f77-4d67-b4da-6ccf3fbc32a8.png?v=1795616374"
-  },
-  {
-   "id": "wraith-10862045200577",
-   "kaynak": "Wraith Esports",
-   "baslik": "ESPTiger Cloud Grip Tape",
-   "kategori": "Mouse Aksesuarı",
-   "eski_fiyat": 499.0,
-   "yeni_fiyat": 399.0,
-   "indirim_orani": 20,
-   "para_birimi": "TRY",
-   "link": "https://wraithesports.com/products/esptiger-cloud-grip-tape",
-   "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/Yesil_6764c3d8-6ac9-41f0-ba48-754ed1aa7533.png?v=1764328357"
   },
   {
    "id": "wraith-10738390466753",
