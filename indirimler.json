@@ -1,6 +1,6 @@
 {
- "guncellenme": "2026-12-30T09:24:31+00:00",
- "toplam": 676,
+ "guncellenme": "2026-12-30T11:18:33+00:00",
+ "toplam": 675,
  "kaynaklar": {
   "Steam": {
    "durum": "hata",
@@ -8,7 +8,7 @@
   },
   "Wraith Esports": {
    "durum": "basarili",
-   "urun_sayisi": 676
+   "urun_sayisi": 675
   }
  },
  "urunler": [
@@ -1283,18 +1283,6 @@
    "para_birimi": "TRY",
    "link": "https://wraithesports.com/products/formula-v-line-air-mesh-gx300-bilgisayar-kasasi",
    "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/4_427e207d-84a2-4dd2-a751-5111438e1627.png?v=1784725111"
-  },
-  {
-   "id": "wraith-10531042197697",
-   "kaynak": "Wraith Esports",
-   "baslik": "Moondrop Quark 2 IEM Kulaklık",
-   "kategori": "Kulaklık ve Ses",
-   "eski_fiyat": 1299.0,
-   "yeni_fiyat": 999.0,
-   "indirim_orani": 23,
-   "para_birimi": "TRY",
-   "link": "https://wraithesports.com/products/moondrop-quarks-2-iem-kulaklik",
-   "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/Moondrop-Quark-2-Dynamic-Wired-IEM-Grey_1.webp?v=1723792082"
   },
   {
    "id": "wraith-10816503709889",
