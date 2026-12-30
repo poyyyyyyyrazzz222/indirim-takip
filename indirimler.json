@@ -1,6 +1,6 @@
 {
- "guncellenme": "2026-12-30T17:19:24+00:00",
- "toplam": 674,
+ "guncellenme": "2026-12-30T23:13:29+00:00",
+ "toplam": 673,
  "kaynaklar": {
   "Steam": {
    "durum": "hata",
@@ -8,7 +8,7 @@
   },
   "Wraith Esports": {
    "durum": "basarili",
-   "urun_sayisi": 674
+   "urun_sayisi": 673
   }
  },
  "urunler": [
@@ -3011,18 +3011,6 @@
    "para_birimi": "TRY",
    "link": "https://wraithesports.com/products/chilkey-glacier-lw-8k-wireless-mouse",
    "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/Mor-1.png?v=1766738518"
-  },
-  {
-   "id": "wraith-10688020447425",
-   "kaynak": "Wraith Esports",
-   "baslik": "Darmoshark M3S Max Wireless Mouse",
-   "kategori": "Mouse",
-   "eski_fiyat": 2999.0,
-   "yeni_fiyat": 2699.0,
-   "indirim_orani": 10,
-   "para_birimi": "TRY",
-   "link": "https://wraithesports.com/products/darmoshark-m3s-max-wireless-mouse",
-   "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/M3S_MAX_Black_bb6df020-771f-4101-a1a3-350f57a74d9b.png?v=1742807027"
   },
   {
    "id": "wraith-10869956247745",
