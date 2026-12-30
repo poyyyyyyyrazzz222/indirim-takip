@@ -1,6 +1,6 @@
 {
- "guncellenme": "2026-12-29T13:39:01+00:00",
- "toplam": 675,
+ "guncellenme": "2026-12-30T09:24:31+00:00",
+ "toplam": 676,
  "kaynaklar": {
   "Steam": {
    "durum": "hata",
@@ -8,7 +8,7 @@
   },
   "Wraith Esports": {
    "durum": "basarili",
-   "urun_sayisi": 675
+   "urun_sayisi": 676
   }
  },
  "urunler": [
@@ -4631,6 +4631,18 @@
    "para_birimi": "TRY",
    "link": "https://wraithesports.com/products/teevolution-terra-pro-wireless-mouse",
    "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/b1.png?v=1750665670"
+  },
+  {
+   "id": "wraith-10989716865217",
+   "kaynak": "Wraith Esports",
+   "baslik": "TRYX TURRIS 620 İşlemci Soğutucu",
+   "kategori": "Diğer",
+   "eski_fiyat": 8499.0,
+   "yeni_fiyat": 7699.0,
+   "indirim_orani": 9,
+   "para_birimi": "TRY",
+   "link": "https://wraithesports.com/products/tryx-turris-620-i̇slemci-sogutucu",
+   "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/blck_df587200-8736-4b52-8d92-bb5209a803f3.png?v=1780300036"
   },
   {
    "id": "wraith-10910378787009",
