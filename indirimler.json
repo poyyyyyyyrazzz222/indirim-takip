@@ -1,5 +1,5 @@
 {
- "guncellenme": "2026-12-30T13:36:10+00:00",
+ "guncellenme": "2026-12-30T15:23:49+00:00",
  "toplam": 675,
  "kaynaklar": {
   "Steam": {
@@ -5197,6 +5197,18 @@
    "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/1_34f8f598-61a4-4330-8959-95d817084b08.png?v=1786601647"
   },
   {
+   "id": "wraith-10440872329409",
+   "kaynak": "Wraith Esports",
+   "baslik": "Kiwi Ears Cadenza IEM Kulaklık",
+   "kategori": "Kulaklık ve Ses",
+   "eski_fiyat": 2399.0,
+   "yeni_fiyat": 2199.0,
+   "indirim_orani": 8,
+   "para_birimi": "TRY",
+   "link": "https://wraithesports.com/products/kiwi-ears-cadenza",
+   "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/Kiwiearscadenza-blue_600x_mavi.webp?v=1717761191"
+  },
+  {
    "id": "wraith-11002018365633",
    "kaynak": "Wraith Esports",
    "baslik": "Lamzu Thorn V2 Wireless Mouse",
@@ -7307,18 +7319,6 @@
    "para_birimi": "TRY",
    "link": "https://wraithesports.com/products/yunzii-al98-pro-aluminyum-mekanik-klavye",
    "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/blck_c0636e75-d4b1-43f0-9029-6bd146a201e3.png?v=1785147274"
-  },
-  {
-   "id": "wraith-10892161024193",
-   "kaynak": "Wraith Esports",
-   "baslik": "YUNZII RT75 Pro Klavye (Manyetik Switch / HE)",
-   "kategori": "Klavye",
-   "eski_fiyat": 5499.0,
-   "yeni_fiyat": 5199.0,
-   "indirim_orani": 5,
-   "para_birimi": "TRY",
-   "link": "https://wraithesports.com/products/yunzii-rt75-pro-mekanik-klavye",
-   "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/bb_a5e1377c-32f5-47ba-9b74-ae50d9fe5cb5.png?v=1768820769"
   },
   {
    "id": "wraith-10898673434817",
