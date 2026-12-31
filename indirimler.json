@@ -1,6 +1,6 @@
 {
- "guncellenme": "2026-12-31T07:50:44+00:00",
- "toplam": 672,
+ "guncellenme": "2026-12-31T09:22:36+00:00",
+ "toplam": 670,
  "kaynaklar": {
   "Steam": {
    "durum": "hata",
@@ -8,7 +8,7 @@
   },
   "Wraith Esports": {
    "durum": "basarili",
-   "urun_sayisi": 672
+   "urun_sayisi": 670
   }
  },
  "urunler": [
@@ -3997,18 +3997,6 @@
    "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/a9siyah_a439f351-d4e2-4c5b-adc0-dcfec79977b9.png?v=1781608319"
   },
   {
-   "id": "wraith-10895236759745",
-   "kaynak": "Wraith Esports",
-   "baslik": "ATK Dragonfly Y9 Wireless Mouse",
-   "kategori": "Mouse",
-   "eski_fiyat": 4399.0,
-   "yeni_fiyat": 3999.0,
-   "indirim_orani": 9,
-   "para_birimi": "TRY",
-   "link": "https://wraithesports.com/products/atk-dragonfly-y9-wireless-mouse",
-   "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/w_2fb888f1-c085-4f5e-b309-efae575843a5.png?v=1769167317"
-  },
-  {
    "id": "wraith-11134703337665",
    "kaynak": "Wraith Esports",
    "baslik": "ATK Neptune N9 V2 Kablosuz Kulaklık",
@@ -5171,18 +5159,6 @@
    "para_birimi": "TRY",
    "link": "https://wraithesports.com/products/kiwi-ears-ad1-pro-dac-amp-ses-karti",
    "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/1_34f8f598-61a4-4330-8959-95d817084b08.png?v=1786601647"
-  },
-  {
-   "id": "wraith-10440872329409",
-   "kaynak": "Wraith Esports",
-   "baslik": "Kiwi Ears Cadenza IEM Kulaklık",
-   "kategori": "Kulaklık ve Ses",
-   "eski_fiyat": 2399.0,
-   "yeni_fiyat": 2199.0,
-   "indirim_orani": 8,
-   "para_birimi": "TRY",
-   "link": "https://wraithesports.com/products/kiwi-ears-cadenza",
-   "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/Kiwiearscadenza-blue_600x_mavi.webp?v=1717761191"
   },
   {
    "id": "wraith-11002018365633",
