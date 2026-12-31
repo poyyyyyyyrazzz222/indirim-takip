@@ -1,6 +1,6 @@
 {
- "guncellenme": "2026-12-31T17:22:21+00:00",
- "toplam": 670,
+ "guncellenme": "2026-12-31T21:14:13+00:00",
+ "toplam": 669,
  "kaynaklar": {
   "Steam": {
    "durum": "hata",
@@ -8,7 +8,7 @@
   },
   "Wraith Esports": {
    "durum": "basarili",
-   "urun_sayisi": 670
+   "urun_sayisi": 669
   }
  },
  "urunler": [
@@ -3011,18 +3011,6 @@
    "para_birimi": "TRY",
    "link": "https://wraithesports.com/products/chilkey-glacier-lw-8k-wireless-mouse",
    "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/Mor-1.png?v=1766738518"
-  },
-  {
-   "id": "wraith-10869956247745",
-   "kaynak": "Wraith Esports",
-   "baslik": "Darmoshark Top75 HE Wired Klavye (Manyetik Switch / HE)",
-   "kategori": "Klavye",
-   "eski_fiyat": 3899.0,
-   "yeni_fiyat": 3499.0,
-   "indirim_orani": 10,
-   "para_birimi": "TRY",
-   "link": "https://wraithesports.com/products/darmoshark-top75-he-kablolu-klavye-manyetik-switch-he",
-   "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/1_2a66607c-479b-4ed0-86a5-d1ae4bab5aaa.png?v=1767619138"
   },
   {
    "id": "wraith-10878827987137",
