@@ -1,5 +1,5 @@
 {
- "guncellenme": "2026-12-31T09:22:36+00:00",
+ "guncellenme": "2026-12-31T17:22:21+00:00",
  "toplam": 670,
  "kaynaklar": {
   "Steam": {
@@ -3301,18 +3301,6 @@
    "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/ust1_31466de9-08f8-45a1-8e57-672bb672b609.png?v=1781072495"
   },
   {
-   "id": "wraith-10835913441473",
-   "kaynak": "Wraith Esports",
-   "baslik": "KEFINE Klean IEM Kulaklık",
-   "kategori": "Kulaklık ve Ses",
-   "eski_fiyat": 2999.0,
-   "yeni_fiyat": 2699.0,
-   "indirim_orani": 10,
-   "para_birimi": "TRY",
-   "link": "https://wraithesports.com/products/kefine-klean-iem-kulaklik",
-   "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/1_03dfb760-8699-4176-95f5-fc4e51278dfc.png?v=1761909204"
-  },
-  {
    "id": "wraith-11053882081473",
    "kaynak": "Wraith Esports",
    "baslik": "KEYMOJI STUDIO Alfa Romeo C42 Tuş Takımı",
@@ -5663,6 +5651,18 @@
    "para_birimi": "TRY",
    "link": "https://wraithesports.com/products/gateron-melodic-mekanik-switch",
    "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/m2_4dfc7bc2-4f0f-4d2f-9322-7bd4529ed03a.png?v=1756389068"
+  },
+  {
+   "id": "wraith-10835913441473",
+   "kaynak": "Wraith Esports",
+   "baslik": "KEFINE Klean IEM Kulaklık",
+   "kategori": "Kulaklık ve Ses",
+   "eski_fiyat": 2699.0,
+   "yeni_fiyat": 2499.0,
+   "indirim_orani": 7,
+   "para_birimi": "TRY",
+   "link": "https://wraithesports.com/products/kefine-klean-iem-kulaklik",
+   "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/1_03dfb760-8699-4176-95f5-fc4e51278dfc.png?v=1761909204"
   },
   {
    "id": "wraith-10997440577729",
