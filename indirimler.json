@@ -1,6 +1,6 @@
 {
- "guncellenme": "2026-12-30T23:13:29+00:00",
- "toplam": 673,
+ "guncellenme": "2026-12-31T01:39:07+00:00",
+ "toplam": 672,
  "kaynaklar": {
   "Steam": {
    "durum": "hata",
@@ -8,7 +8,7 @@
   },
   "Wraith Esports": {
    "durum": "basarili",
-   "urun_sayisi": 673
+   "urun_sayisi": 672
   }
  },
  "urunler": [
@@ -5243,18 +5243,6 @@
    "para_birimi": "TRY",
    "link": "https://wraithesports.com/products/moondrop-edge-kablosuz-kulaklik",
    "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/edgeblack.png?v=1780575769"
-  },
-  {
-   "id": "wraith-10898705481921",
-   "kaynak": "Wraith Esports",
-   "baslik": "NICEHCK BlackCat IEM Kablo",
-   "kategori": "Kulaklık ve Ses",
-   "eski_fiyat": 1199.0,
-   "yeni_fiyat": 1099.0,
-   "indirim_orani": 8,
-   "para_birimi": "TRY",
-   "link": "https://wraithesports.com/products/nicehck-blackcat-iem-kablo",
-   "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/blackcat3.5_eb5dbbb1-4520-4360-ba5a-cee80efac778.png?v=1782139191"
   },
   {
    "id": "wraith-10922746478785",
