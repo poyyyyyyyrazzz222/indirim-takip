@@ -1,6 +1,6 @@
 {
- "guncellenme": "2026-12-31T21:14:13+00:00",
- "toplam": 669,
+ "guncellenme": "2027-01-01T21:14:22+00:00",
+ "toplam": 668,
  "kaynaklar": {
   "Steam": {
    "durum": "hata",
@@ -8,7 +8,7 @@
   },
   "Wraith Esports": {
    "durum": "basarili",
-   "urun_sayisi": 669
+   "urun_sayisi": 668
   }
  },
  "urunler": [
@@ -5699,18 +5699,6 @@
    "para_birimi": "TRY",
    "link": "https://wraithesports.com/products/keytok-shell-tus-takimi",
    "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/shell.png?v=1781165957"
-  },
-  {
-   "id": "wraith-10897102307521",
-   "kaynak": "Wraith Esports",
-   "baslik": "KeyTok XXX - Matte Tuş Takımı",
-   "kategori": "Klavye Aksesuarı",
-   "eski_fiyat": 1499.0,
-   "yeni_fiyat": 1399.0,
-   "indirim_orani": 7,
-   "para_birimi": "TRY",
-   "link": "https://wraithesports.com/products/keytok-xxx-matte-tus-takimi",
-   "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/xxx.png?v=1769419203"
   },
   {
    "id": "wraith-10944156926145",
