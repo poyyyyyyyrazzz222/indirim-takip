@@ -1,6 +1,6 @@
 {
- "guncellenme": "2027-01-01T21:14:22+00:00",
- "toplam": 668,
+ "guncellenme": "2027-01-02T01:39:37+00:00",
+ "toplam": 667,
  "kaynaklar": {
   "Steam": {
    "durum": "hata",
@@ -8,7 +8,7 @@
   },
   "Wraith Esports": {
    "durum": "basarili",
-   "urun_sayisi": 668
+   "urun_sayisi": 667
   }
  },
  "urunler": [
@@ -2651,18 +2651,6 @@
    "para_birimi": "TRY",
    "link": "https://wraithesports.com/products/kiwi-ears-s-link-iem-kablo",
    "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/ust_97ef88bd-073f-493e-a75e-6406d813d4cc.png?v=1781182951"
-  },
-  {
-   "id": "wraith-11004435103937",
-   "kaynak": "Wraith Esports",
-   "baslik": "LeadJoy Saber Plus Oyun Kolu",
-   "kategori": "Oyun Kolu",
-   "eski_fiyat": 3699.0,
-   "yeni_fiyat": 3299.0,
-   "indirim_orani": 11,
-   "para_birimi": "TRY",
-   "link": "https://wraithesports.com/products/leadjoy-saber-plus-oyun-kolu",
-   "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/blck_4cabc749-2dc3-406b-a3e4-1d7cdc34f072.png?v=1782204062"
   },
   {
    "id": "wraith-10910919688385",
