@@ -1,6 +1,6 @@
 {
- "guncellenme": "2027-01-02T01:39:37+00:00",
- "toplam": 667,
+ "guncellenme": "2027-01-02T07:35:16+00:00",
+ "toplam": 666,
  "kaynaklar": {
   "Steam": {
    "durum": "hata",
@@ -8,7 +8,7 @@
   },
   "Wraith Esports": {
    "durum": "basarili",
-   "urun_sayisi": 667
+   "urun_sayisi": 666
   }
  },
  "urunler": [
@@ -2531,18 +2531,6 @@
    "para_birimi": "TRY",
    "link": "https://wraithesports.com/products/dysphoria-mio-cam-mousepad",
    "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/111_2baf8284-b2ce-46ce-9bd2-54fcee1ba049.png?v=1781250683"
-  },
-  {
-   "id": "wraith-11013086249153",
-   "kaynak": "Wraith Esports",
-   "baslik": "EPZ G20 Pro IEM Kulaklık",
-   "kategori": "Kulaklık ve Ses",
-   "eski_fiyat": 3799.0,
-   "yeni_fiyat": 3399.0,
-   "indirim_orani": 11,
-   "para_birimi": "TRY",
-   "link": "https://wraithesports.com/products/epz-g20-pro-iem-kulaklik",
-   "gorsel": "https://cdn.shopify.com/s/files/1/0564/0096/9921/files/ornge1_2d0bf7e3-a28e-493f-a00c-44996d448f38.png?v=1783343440"
   },
   {
    "id": "wraith-10878645862593",
